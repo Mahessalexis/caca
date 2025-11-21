@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-from .config import ASSETS        # ← AJOUTER ÇA
+from .config import ASSETS       
 from .optimization import risk_parity_weights
 
 
